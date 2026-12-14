@@ -123,7 +123,7 @@
 	"HDR_P0_NMI_BTN_BUF_R_N", "FPGA_JTAG_SCM_DBREQ_N",
 	"Channel6_leakage_present", "whdt_sel",
 	"R_EAM0_NIC_CBL_PRSNT_L", "JTAG_CPLD_TRST_R_N",
-	"R_EAM1_NIC_CBL_PRSNT_L", "",
+	"R_EAM1_NIC_CBL_PRSNT_L", "RSMRST_N_ASSERT",
 	"L_EAM0_NIC_CBL_PRSNT_L", "",
 	"L_EAM1_NIC_CBL_PRSNT_L", "",
 
